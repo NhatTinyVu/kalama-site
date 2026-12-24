@@ -1,0 +1,7 @@
+{
+  "name": "kalama-site",
+  "compatibility_date": "2026-12-11",
+  "assets": { "directory": "./dist" },
+  "routes": [{ "pattern": "kalama.edu.pl", "custom_domain": true }],
+  "send_metrics": false,
+}
