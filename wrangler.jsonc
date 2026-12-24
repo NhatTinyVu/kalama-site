@@ -4,4 +4,6 @@
   "assets": { "directory": "./dist" },
   "routes": [{ "pattern": "kalama.edu.pl", "custom_domain": true }],
   "send_metrics": false,
+  "preview_urls": true,
+  "previews": {},
 }
