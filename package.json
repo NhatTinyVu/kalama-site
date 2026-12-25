@@ -1,79 +1,21 @@
 {
-  "name": "chirping",
-  "version": "1.2.1",
+  "name": "kalama-starlight",
   "type": "module",
-  "description": "A Chirpy-inspired, single-template, multilingual Astro v7 theme with Tailwind v4, daisyUI, MDX, Pagefind, and Giscus.",
-  "license": "MIT",
-  "engines": {
-    "bun": ">=1.1.0"
-  },
+  "version": "0.0.1",
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "astro build && bun run pagefind",
+    "build": "astro build",
     "preview": "astro preview",
-    "serve": "bun run build && bun preview",
-    "astro": "astro",
-    "pagefind": "pagefind --site dist --output-subdir _pagefind",
-    "postbuild": "echo \"Pagefind index generated in dist/_pagefind\"",
-    "typecheck": "astro check",
-    "test": "bun test",
-    "lint": "eslint . --max-warnings=0",
-    "lint:fix": "eslint . --fix",
-    "format": "prettier --write \"**/*.{astro,ts,tsx,js,jsx,md,mdx,css,json}\"",
-    "format:check": "prettier --check \"**/*.{astro,ts,tsx,js,jsx,md,mdx,css,json}\""
+    "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/markdown-satteri": "^0.5.0",
-    "@astrojs/mdx": "^8.2.0",
-    "@astrojs/rss": "^4.0.20",
-    "@astrojs/sitemap": "^3.7.8",
-    "@nullpinter/satteri-katex": "^0.3.0",
-    "astro": "^7.5.1",
-    "astro-expressive-code": "^0.44.4",
-    "astro-icon": "^1.2.0",
-    "mermaid": "^12.0.0",
-    "satteri-external-links": "^0.1.1"
+    "@astrojs/starlight": "^0.43.4",
+    "astro": "^7.3.6",
+    "sharp": "^0.35.3",
+    "starlight-llms-txt": "^0.12.0"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.12",
-    "@eslint/js": "^10.0.1",
-    "@fontsource/inter": "^5.3.0",
-    "@fontsource/jetbrains-mono": "5.3.0",
-    "@fontsource/lato": "5.3.0",
-    "@fontsource/source-sans-3": "5.3.1",
-    "@iconify-json/lucide": "^1.2.164",
-    "@iconify-json/simple-icons": "^1.2.105",
-    "@resvg/resvg-js": "^2.6.2",
-    "@tailwindcss/vite": "^4.3.5",
-    "@types/bun": "^1.4.5",
-    "@typescript-eslint/eslint-plugin": "^8.74.0",
-    "@typescript-eslint/parser": "^8.74.0",
-    "daisyui": "^5.8.3",
-    "eslint": "^10.16.0",
-    "eslint-plugin-astro": "^3.2.3",
-    "eslint-plugin-jsx-a11y": "^6.10.2",
-    "katex": "^0.19.1",
-    "pagefind": "^1.6.0",
-    "prettier": "^3.10.2",
-    "prettier-plugin-astro": "^1.0.0",
-    "prettier-plugin-tailwindcss": "^0.8.1",
-    "satori": "^0.64.3",
-    "shiki": "^4.6.0",
-    "tailwindcss": "^4.3.5",
-    "typescript": "^6.0.3",
     "wrangler": "^4.177.0"
-  },
-  "keywords": [
-    "astro",
-    "astro-theme",
-    "chirpy",
-    "tailwindcss",
-    "daisyui",
-    "mdx",
-    "pagefind",
-    "giscus",
-    "i18n",
-    "blog"
-  ]
+  }
 }
