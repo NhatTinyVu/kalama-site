@@ -1,0 +1,31 @@
+---
+title: Sổ tay của NhatTinyVu
+description: Sổ tay của một người mày mò về toán, khoa học và làm phần mềm.
+template: splash
+hero:
+  tagline: Ghi chép về toán, khoa học và phần mềm. Có cái đã kiểm chứng, có cái còn là câu hỏi mở.
+  actions:
+    - text: Bắt đầu với Toán
+      link: /vi/math/
+      icon: right-arrow
+---
+
+import { Card, CardGrid } from "@astrojs/starlight/components";
+
+<CardGrid>
+  <Card title="Toán" icon="open-book">
+    [Ghi chép và câu hỏi mở](/vi/math/)
+  </Card>
+  <Card title="Khoa học" icon="star">
+    [Tư duy khoa học](/vi/science/)
+  </Card>
+  <Card title="Phần mềm" icon="seti:config">
+    [Dự án và demo](/vi/software/)
+  </Card>
+  <Card title="AI" icon="rocket">
+    [AI làm được gì, không làm được gì](/vi/ai/)
+  </Card>
+  <Card title="Nhật ký" icon="pencil">
+    [Tiến độ thật, bài học thật](/vi/journal/)
+  </Card>
+</CardGrid>

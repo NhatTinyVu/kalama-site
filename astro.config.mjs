@@ -11,8 +11,8 @@ export default defineConfig({
       title: `NhatTinyVu's blog`,
       description: `A tinkerer's notebook on math, science, and building software.`,
       locales: {
-        root: { label: "Tiếng Việt", lang: "vi" },
-        en: { label: "English", lang: "en" },
+        root: { label: "English", lang: "en" },
+        vi: { label: "Tiếng Việt", lang: "vi" },
       },
       social: [
         {
